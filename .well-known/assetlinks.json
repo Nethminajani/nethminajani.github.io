@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nethminajani.twa",
+      "sha256_cert_fingerprints": [
+        "3D:D7:7E:E2:72:56:AD:98:6C:2D:2E:14:70:FF:F2:42:E7:E6:DF:AD:A5:B9:F7:5D:5F:55:D0:8F:9C:70:A7:7F"
+      ]
+    }
+  }
+]
